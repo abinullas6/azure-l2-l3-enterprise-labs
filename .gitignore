@@ -1,0 +1,23 @@
+# Terraform & Secrets Protection
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+override.tf
+override.tf.json
+
+# Credentials, Keys & Local Logs
+*.env
+*.pem
+*.key
+*.pfx
+*.p12
+*.publishsettings
+*secret*
+*password*
+logs/
+*.log
+.DS_Store
+Thumbs.db
